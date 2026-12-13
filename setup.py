@@ -21,7 +21,7 @@ setup(
     packages=find_packages(where="src"),
     package_dir={"": "src"},
     package_data={"dsenum": ["py.typed"]},
-    python_requires=">=3.9",
+    python_requires=">=3.10",
     setup_requires=["setuptools_scm", "numpy", "Cython>=0.29.1"],
     install_requires=[
         "setuptools",
@@ -76,7 +76,6 @@ setup(
         "License :: OSI Approved :: MIT License",
         "Operating System :: POSIX :: Linux",
         "Programming Language :: Python",
-        "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
