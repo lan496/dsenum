@@ -6,11 +6,6 @@ on:
   pull_request:
     branches: [master]
 
-env:
-  # pyzdd 0.3.0 has no wheels past cp311, and its sdist bundles pybind11
-  # v2.10.0, which CMake 4 rejects. Drop this once a pyzdd release ships them.
-  CMAKE_POLICY_VERSION_MINIMUM: "3.5"
-
 jobs:
   tests:
     runs-on: ubuntu-latest
